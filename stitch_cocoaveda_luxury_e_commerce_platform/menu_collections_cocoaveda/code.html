@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>COCOAVEDA | Luxury Collections</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#241a00",
+                    "on-primary-container": "#aa9084",
+                    "inverse-surface": "#e2e2e2",
+                    "surface-dim": "#121414",
+                    "on-secondary-container": "#342800",
+                    "on-secondary-fixed-variant": "#574500",
+                    "primary-container": "#3c2a21",
+                    "secondary-container": "#af8d11",
+                    "surface-container-high": "#282a2b",
+                    "surface": "#121414",
+                    "tertiary-fixed": "#e5e2e1",
+                    "background": "#121414",
+                    "surface-variant": "#333535",
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary-fixed-dim": "#dec1b3",
+                    "error": "#ffb4ab",
+                    "on-tertiary": "#313030",
+                    "outline": "#9b8e88",
+                    "on-background": "#e2e2e2",
+                    "surface-container": "#1e2020",
+                    "outline-variant": "#4f4540",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "on-error": "#690005",
+                    "on-tertiary-container": "#979595",
+                    "on-secondary": "#3c2f00",
+                    "primary": "#dec1b3",
+                    "on-error-container": "#ffdad6",
+                    "surface-container-highest": "#333535",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "on-surface": "#e2e2e2",
+                    "inverse-primary": "#705a4f",
+                    "on-surface-variant": "#d3c3bd",
+                    "secondary-fixed": "#ffe088",
+                    "tertiary": "#c8c6c5",
+                    "on-primary-fixed-variant": "#574238",
+                    "on-primary": "#3f2c23",
+                    "error-container": "#93000a",
+                    "surface-bright": "#37393a",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "secondary": "#e9c349",
+                    "tertiary-container": "#2e2e2e",
+                    "primary-fixed": "#fbdcce",
+                    "surface-container-lowest": "#0c0f0f",
+                    "surface-container-low": "#1a1c1c",
+                    "inverse-on-surface": "#2f3131",
+                    "surface-tint": "#dec1b3",
+                    "on-primary-fixed": "#281810"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px",
+                    "margin-desktop": "80px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #121414; color: #e2e2e2; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .product-card-hover:hover { transform: scale(1.02); box-shadow: 0 0 40px rgba(233, 195, 73, 0.1); }
+        .category-pill.active { background: #e9c349; color: #121414; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0c0f0f; }
+        ::-webkit-scrollbar-thumb { background: #3c2a21; border-radius: 10px; }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-primary-container/70 backdrop-blur-xl border-b border-white/10 shadow-2xl transition-all duration-500">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="font-display-lg text-secondary tracking-tighter cursor-pointer">COCOAVEDA</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary-container/80 hover:text-secondary hover:scale-105 transition-all duration-300" href="#">Home</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-secondary border-b-2 border-secondary pb-1 hover:text-secondary hover:scale-105 transition-all duration-300" href="#">Menu</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary-container/80 hover:text-secondary hover:scale-105 transition-all duration-300" href="#">Collections</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary-container/80 hover:text-secondary hover:scale-105 transition-all duration-300" href="#">Gift Boxes</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary-container/80 hover:text-secondary hover:scale-105 transition-all duration-300" href="#">Healthy Range</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary-container/80 hover:text-secondary hover:scale-105 transition-all duration-300" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-secondary text-2xl hover:scale-110 transition-transform">shopping_bag</button>
+<button class="material-symbols-outlined text-secondary text-2xl hover:scale-110 transition-transform">person</button>
+<button class="md:hidden material-symbols-outlined text-secondary text-2xl">menu</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-40 pb-20 overflow-hidden">
+
+<div class="relative px-margin-desktop max-w-container-max mx-auto text-center">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest block mb-4 uppercase">Artisanal Craftsmanship</span>
+<h1 class="font-display-lg text-display-lg text-white mb-6">The Chocolate Treasury</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12 opacity-80">
+                Explore our curated collections of rare single-origin bars and artisanal infusions, tempered to perfection for the most discerning palates.
+            </p>
+<!-- Category Filter Bar -->
+<div class="glass-nav bg-surface-container/40 border border-white/5 rounded-full p-2 inline-flex gap-2 mx-auto">
+<button class="category-pill active font-label-caps text-label-caps px-8 py-3 rounded-full transition-all duration-300 uppercase tracking-widest" onclick="filterCategory('all')">All Collections</button>
+<button class="category-pill font-label-caps text-label-caps text-on-surface-variant hover:text-secondary px-8 py-3 rounded-full transition-all duration-300 uppercase tracking-widest" onclick="filterCategory('signature')">Signature Bars</button>
+<button class="category-pill font-label-caps text-label-caps text-on-surface-variant hover:text-secondary px-8 py-3 rounded-full transition-all duration-300 uppercase tracking-widest" onclick="filterCategory('marble')">Marble Collection</button>
+<button class="category-pill font-label-caps text-label-caps text-on-surface-variant hover:text-secondary px-8 py-3 rounded-full transition-all duration-300 uppercase tracking-widest" onclick="filterCategory('healthy')">Healthy Range</button>
+</div>
+</div>
+</header>
+<!-- Product Grid -->
+<main class="pb-32 px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12" id="product-grid">
+<!-- Product: Signature Milk -->
+<div class="product-item" data-category="signature">
+<div class="product-card-hover group relative overflow-hidden bg-surface-container-low transition-all duration-500 rounded-lg">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A macro photograph of a luxurious milk chocolate bar with professional studio lighting. The bar has a silk-smooth texture, featuring the COCOAVEDA embossed logo. It rests on a dark matte slate background with golden cocoa dust scattered artistically around it. The overall aesthetic is ultra-premium, dark, and decadent with warm amber highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-2BaESjn06CYpCgnKiujcUukNs82dKf1xTo0JsoT_aninVn60tQgxJ8Hbse5pHUzSafx6FFbddhrl1Dx4kv6dArQcHYA4EgIeHM-lXM64FS32Jdwm64MIz-JOZMMG8VO1-FhoyVLx8IVAC_u8Kvd2ZYjunx8j-sxkZX0khSSkjEGfZDZP1DHAa2Wcer432078cqTIoViQ05vRgJrrxu6K9-HlC5n1_LwOE9EqZHgUoTMy-DF-OmkHFAqCPJY4iK1g5rvmaT2LmTjA"/>
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container/60 backdrop-blur-md border border-white/10 hover:border-secondary group/heart transition-all">
+<span class="material-symbols-outlined text-secondary group-hover/heart:fill-1 transition-all" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-1">Classic Milk</h3>
+<p class="font-label-caps text-label-caps text-secondary mb-4">SIGNATURE COLLECTION</p>
+</div>
+<p class="font-headline-sm text-secondary">₹165</p>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 line-clamp-2">Smooth, velvety 38% cocoa solids blended with premium Himalayan milk for a buttery finish.</p>
+<div class="flex items-center gap-4 text-on-surface-variant/60 font-label-caps text-[10px] mb-8">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">scale</span> 80G</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">workspace_premium</span> SINGLE ORIGIN</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-secondary text-on-secondary-fixed py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all">Buy Now</button>
+<button class="border border-outline-variant text-white py-3 font-label-caps text-label-caps uppercase tracking-widest hover:bg-white/5 transition-all">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product: Ruby Marble -->
+<div class="product-item" data-category="marble">
+<div class="product-card-hover group relative overflow-hidden bg-surface-container-low transition-all duration-500 rounded-lg">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="High-fidelity product photography of a Ruby Marble chocolate bar. The bar showcases stunning swirls of pink ruby chocolate and white cream, resembling polished rose quartz. The background is a dark, minimalist matte surface with soft pink ambient lighting from the side. Tiny dried rose petals are scattered around the bar for an artisanal feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA_eUaHGwi4y7YeZ97exIhZ8zigsOOuJzDHzFa4G4qs5TNyfWSLEd62PzrH-JI-2LVvPJ2veBUSTh5wcfuO-Iei1kd_PSMG0xhE0bHicCNrRtvqhdS5yl8-F6-X0YzJigPtktx2bBybdoXiUTYDz9lPWlhPzm0qpvHEP99TfklDHs4DRv5TWZTJ7SJd8k7OUmosSyE4fpb5MCS-oih4pjJzlwN221yTm-GpgVt6sIqBzQvn7NX87MO0d-UmRcERZx2DUivunr9f9lH"/>
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container/60 backdrop-blur-md border border-white/10 hover:border-secondary group/heart transition-all">
+<span class="material-symbols-outlined text-secondary group-hover/heart:fill-1 transition-all" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+<span class="absolute top-4 left-4 bg-secondary text-on-secondary-fixed font-label-caps text-[10px] px-3 py-1 rounded-full uppercase tracking-tighter">Boutique Exclusive</span>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-1">Ruby Marble</h3>
+<p class="font-label-caps text-label-caps text-secondary mb-4">MARBLE COLLECTION</p>
+</div>
+<p class="font-headline-sm text-secondary">₹220</p>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 line-clamp-2">Naturally pink cocoa with notes of berries, swirled with premium white chocolate ganache.</p>
+<div class="flex items-center gap-4 text-on-surface-variant/60 font-label-caps text-[10px] mb-8">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">scale</span> 100G</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">palette</span> ARTISAN SWIRL</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-secondary text-on-secondary-fixed py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all">Buy Now</button>
+<button class="border border-outline-variant text-white py-3 font-label-caps text-label-caps uppercase tracking-widest hover:bg-white/5 transition-all">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product: 85% Dark -->
+<div class="product-item" data-category="healthy">
+<div class="product-card-hover group relative overflow-hidden bg-surface-container-low transition-all duration-500 rounded-lg">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A minimalist and sharp photo of an 85 percent dark chocolate bar. The bar is intensely dark, almost black, with a sophisticated matte finish. It is placed on a dark walnut wood surface with a dramatic single light source creating high-contrast shadows. Raw cocoa beans and a gold leaf accent are positioned next to the bar to emphasize its healthy and luxury nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmdlH0x-V1hkWADgzFFQkhFIlv_FIQCh7hzBl_ywWOXin6E9m-338p2GEAM6emIa_NZkFGdZb7P9uNc2Tw3u28jDTvwv423JQa_HrwVPMjwN5tl0PnJg2zSvqznSGMcntrtudKY9Lg1TWQnC5o-dtXHNa7zIYKZhPoz5vrNudKtyhjsfe8AZtuXF3I0VWYzobMJiEDOihFTUISOcdTVr5cuyHCkQXyPcApdD8vcjTbZ-fBwyfogmrbHghx1PSAt3D6sHo9ExkJ2q_7"/>
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container/60 backdrop-blur-md border border-white/10 hover:border-secondary group/heart transition-all">
+<span class="material-symbols-outlined text-secondary group-hover/heart:fill-1 transition-all" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-1">Noir 85%</h3>
+<p class="font-label-caps text-label-caps text-secondary mb-4">HEALTHY COLLECTION</p>
+</div>
+<p class="font-headline-sm text-secondary">₹195</p>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 line-clamp-2">Pure Ecuadorian dark chocolate with intense notes of toasted nuts and smoke. Vegan friendly.</p>
+<div class="flex items-center gap-4 text-on-surface-variant/60 font-label-caps text-[10px] mb-8">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">eco</span> VEGAN</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">bolt</span> KETO FRIENDLY</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-secondary text-on-secondary-fixed py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all">Buy Now</button>
+<button class="border border-outline-variant text-white py-3 font-label-caps text-label-caps uppercase tracking-widest hover:bg-white/5 transition-all">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product: Golden Marble -->
+<div class="product-item" data-category="marble">
+<div class="product-card-hover group relative overflow-hidden bg-surface-container-low transition-all duration-500 rounded-lg">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxurious golden marble chocolate bar with edible 24k gold leaf flakes. The bar is a masterpiece of caramel-toned chocolate and white cream swirls. Set against a deep emerald velvet background for extreme contrast. The lighting is cinematic, highlighting the reflective nature of the gold flakes and the glossy finish of the tempered chocolate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXQj3aShH0BPvu2Mw4mdDmcex6JQwb2vfC0lLMZcIMqCQzOfHUUxv9H3P-Di5JIEu3EUq24dO0QZ7SxXkIqjpAOcfh1Eo2QksAaMkaILmZkiFFqj1uXl3fola22CmFhajmh0kPHJgL-G0aDqF94v2DWZGFi1nKWmTSyw1wPjJChfA0ib0llVwfoZuWEECyqYJ1ZxzKYJjifjwW1pnY-07qH35sXeWZHSzGbKbCvkjkw1hJtwSpOee_3abhEBNxurGlyWvggxppo2aN"/>
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container/60 backdrop-blur-md border border-white/10 hover:border-secondary group/heart transition-all">
+<span class="material-symbols-outlined text-secondary group-hover/heart:fill-1 transition-all" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-1">Golden Marble</h3>
+<p class="font-label-caps text-label-caps text-secondary mb-4">MARBLE COLLECTION</p>
+</div>
+<p class="font-headline-sm text-secondary">₹240</p>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 line-clamp-2">Hand-poured caramel infused white chocolate with hints of sea salt and gold flakes.</p>
+<div class="flex items-center gap-4 text-on-surface-variant/60 font-label-caps text-[10px] mb-8">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">scale</span> 95G</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">stars</span> LIMITED EDITION</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-secondary text-on-secondary-fixed py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all">Buy Now</button>
+<button class="border border-outline-variant text-white py-3 font-label-caps text-label-caps uppercase tracking-widest hover:bg-white/5 transition-all">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product: Belgian Dark -->
+<div class="product-item" data-category="signature">
+<div class="product-card-hover group relative overflow-hidden bg-surface-container-low transition-all duration-500 rounded-lg">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Authentic Belgian dark chocolate bar, thick and substantial. The packaging is partially visible—a minimalist black paper with gold foil typography. The bar itself is broken into chunks, showing the crisp snap of perfectly tempered cocoa. Soft bokeh background with antique chocolate-making tools made of brass and wood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB_Za9R2PMyzmENSomVqN0iIZFGBv82XuiQpj9Ucbdl8dwhVnZpVNMRf7qFo_n7LKN1eSRb1ljqCfApVW14BxsPlkw-wSeuvtpoMz0wbyerzUdrLiplxbqScvBeFiMkmaTTQlkQhi_kYHsNetHr6Yr3ATPLDCCOAXebYcsr6K3ae4l3hw2sGiEdFCpmpciN16xmjoMgTJmLO-VIY5Hs4uX0vqWx683s7-eMjuh67ZXuMyBGm1l1I-FPWTNqwhmBYD2nIH9YHWbrMuh"/>
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container/60 backdrop-blur-md border border-white/10 hover:border-secondary group/heart transition-all">
+<span class="material-symbols-outlined text-secondary group-hover/heart:fill-1 transition-all" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-1">Belgian Dark</h3>
+<p class="font-label-caps text-label-caps text-secondary mb-4">SIGNATURE COLLECTION</p>
+</div>
+<p class="font-headline-sm text-secondary">₹185</p>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 line-clamp-2">Authentic Belgian cocoa liquor with a perfectly balanced snap and deep earthy finish.</p>
+<div class="flex items-center gap-4 text-on-surface-variant/60 font-label-caps text-[10px] mb-8">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">public</span> IMPORTED COCOA</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">history</span> TRADITIONAL METHOD</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-secondary text-on-secondary-fixed py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all">Buy Now</button>
+<button class="border border-outline-variant text-white py-3 font-label-caps text-label-caps uppercase tracking-widest hover:bg-white/5 transition-all">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product: Keto Hazelnut -->
+<div class="product-item" data-category="healthy">
+<div class="product-card-hover group relative overflow-hidden bg-surface-container-low transition-all duration-500 rounded-lg">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A keto hazelnut chocolate bar designed with a modern health-conscious aesthetic. Whole roasted hazelnuts are visible through the chocolate. The bar is presented on a minimalist white marble platter against a dark charcoal background. Sharp, bright lighting emphasizes the texture of the nuts and the clean lines of the bar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCis519cb16cdxfFspFsIj0gmoCOwU6RRsxE3cL4FHt5rzqepTmfJ4amH2rMLTat1_46ZiyR59KlsDeQRkYSeBFUTF0snwA3PUpN0JbJoBrOJqhHQvzM3tzvwYjxGehjSjOU0iizhaMqIzla9cu0c-gpETvJFhkaqtWkVK004wq5qd6XrAtkW6wR9NSpgMYoPY5JG69tRybE2jrOxf-BRjVrS2H0E66vXp1OnxoYZm8tQY0l8ceWn__sWobmAEI5FAGKe13qByZkKIc"/>
+<div class="absolute top-4 right-4 z-10">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container/60 backdrop-blur-md border border-white/10 hover:border-secondary group/heart transition-all">
+<span class="material-symbols-outlined text-secondary group-hover/heart:fill-1 transition-all" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-white mb-1">Keto Hazelnut</h3>
+<p class="font-label-caps text-label-caps text-secondary mb-4">HEALTHY COLLECTION</p>
+</div>
+<p class="font-headline-sm text-secondary">₹210</p>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 line-clamp-2">Sugar-free dark chocolate packed with slow-roasted Turkish hazelnuts. Zero glycemic impact.</p>
+<div class="flex items-center gap-4 text-on-surface-variant/60 font-label-caps text-[10px] mb-8">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">nutrition</span> SUGAR FREE</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">fitness_center</span> HIGH PROTEIN</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-secondary text-on-secondary-fixed py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all">Buy Now</button>
+<button class="border border-outline-variant text-white py-3 font-label-caps text-label-caps uppercase tracking-widest hover:bg-white/5 transition-all">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 bg-surface-container-lowest border-t border-outline-variant transition-all duration-300">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="font-display-lg-mobile text-secondary mb-6">COCOAVEDA</div>
+<p class="font-body-md text-on-surface-variant max-w-sm mb-8 opacity-70">
+                    Artisanal chocolatiers dedicated to the pursuit of the perfect temper. Every bar is a symphony of flavor and texture.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full text-secondary hover:bg-secondary hover:text-on-secondary-fixed transition-all duration-300" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full text-secondary hover:bg-secondary hover:text-on-secondary-fixed transition-all duration-300" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="w-10 h-10 flex items-center justify-center border border-outline-variant rounded-full text-secondary hover:bg-secondary hover:text-on-secondary-fixed transition-all duration-300" href="#"><span class="material-symbols-outlined">location_on</span></a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-white uppercase tracking-widest mb-2">Experience</h4>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Sustainability</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Shipping</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Returns</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Store Locator</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-white uppercase tracking-widest mb-2">Legal</h4>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Cookie Policy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#">Contact Us</a>
+</div>
+</div>
+<div class="px-margin-desktop max-w-container-max mx-auto mt-20 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between gap-4">
+<p class="font-body-md text-on-surface-variant/50 text-[12px]">© 2024 COCOAVEDA ARTISANAL CHOCOLATIER. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-6">
+<span class="font-label-caps text-[10px] text-on-surface-variant/50">VISA</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant/50">MASTERCARD</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant/50">AMEX</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant/50">APPLE PAY</span>
+</div>
+</div>
+</footer>
+<script>
+        function filterCategory(category) {
+            const items = document.querySelectorAll('.product-item');
+            const buttons = document.querySelectorAll('.category-pill');
+            
+            // Update buttons
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+                btn.classList.add('text-on-surface-variant');
+                if (btn.innerText.toLowerCase().includes(category.toLowerCase()) || 
+                   (category === 'all' && btn.innerText.toLowerCase().includes('all'))) {
+                    btn.classList.add('active');
+                    btn.classList.remove('text-on-surface-variant');
+                }
+            });
+
+            // Filter items with animation
+            items.forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    if (category === 'all' || item.getAttribute('data-category') === category) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'translateY(0)';
+                        }, 50);
+                    } else {
+                        item.style.display = 'none';
+                    }
+                }, 300);
+            });
+        }
+
+        // Floating nav interaction on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('py-2');
+                nav.classList.remove('h-20');
+                nav.classList.add('h-16');
+                nav.classList.add('shadow-2xl');
+            } else {
+                nav.classList.remove('py-2');
+                nav.classList.add('h-20');
+                nav.classList.remove('h-16');
+            }
+        });
+
+        // Initialize state
+        document.addEventListener('DOMContentLoaded', () => {
+            filterCategory('all');
+        });
+    </script>
+</body></html>

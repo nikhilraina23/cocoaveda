@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>COCOAVEDA | My Profile</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#241a00",
+                        "on-primary-container": "#aa9084",
+                        "inverse-surface": "#e2e2e2",
+                        "surface-dim": "#121414",
+                        "on-secondary-container": "#342800",
+                        "on-secondary-fixed-variant": "#574500",
+                        "primary-container": "#3c2a21",
+                        "secondary-container": "#af8d11",
+                        "surface-container-high": "#282a2b",
+                        "surface": "#121414",
+                        "tertiary-fixed": "#e5e2e1",
+                        "background": "#121414",
+                        "surface-variant": "#333535",
+                        "secondary-fixed-dim": "#e9c349",
+                        "primary-fixed-dim": "#dec1b3",
+                        "error": "#ffb4ab",
+                        "on-tertiary": "#313030",
+                        "outline": "#9b8e88",
+                        "on-background": "#e2e2e2",
+                        "surface-container": "#1e2020",
+                        "outline-variant": "#4f4540",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-error": "#690005",
+                        "on-tertiary-container": "#979595",
+                        "on-secondary": "#3c2f00",
+                        "primary": "#dec1b3",
+                        "on-error-container": "#ffdad6",
+                        "surface-container-highest": "#333535",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-surface": "#e2e2e2",
+                        "inverse-primary": "#705a4f",
+                        "on-surface-variant": "#d3c3bd",
+                        "secondary-fixed": "#ffe088",
+                        "tertiary": "#c8c6c5",
+                        "on-primary-fixed-variant": "#574238",
+                        "on-primary": "#3f2c23",
+                        "error-container": "#93000a",
+                        "surface-bright": "#37393a",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "secondary": "#e9c349",
+                        "tertiary-container": "#2e2e2e",
+                        "primary-fixed": "#fbdcce",
+                        "surface-container-lowest": "#0c0f0f",
+                        "surface-container-low": "#1a1c1c",
+                        "inverse-on-surface": "#2f3131",
+                        "surface-tint": "#dec1b3",
+                        "on-primary-fixed": "#281810"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "container-max": "1440px",
+                        "margin-desktop": "80px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #121414;
+            color: #e2e2e2;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-primary-container/70 backdrop-blur-xl border-b border-white/10 shadow-2xl transition-all duration-500">
+    <div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto relative">
+        <div class="font-display-lg text-display-lg text-secondary tracking-tighter cursor-pointer" onclick="window.location.href='/'">COCOAVEDA</div>
+        <div class="hidden md:flex space-x-8 items-center">
+            <a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary-container/80 hover:text-secondary hover:scale-105 transition-all duration-300" href="/">Home</a>
+            <a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary-container/80 hover:text-secondary hover:scale-105 transition-all duration-300" href="/menu">Menu</a>
+            <a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary-container/80 hover:text-secondary hover:scale-105 transition-all duration-300" href="/product">Collections</a>
+            <a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary-container/80 hover:text-secondary hover:scale-105 transition-all duration-300" href="/about">About</a>
+        </div>
+        <div class="flex items-center space-x-6 text-secondary">
+            <button class="material-symbols-outlined hover:scale-110 transition-transform">person</button>
+            <div class="relative">
+                <button class="material-symbols-outlined hover:scale-110 transition-transform" onclick="window.location.href='/cart'">shopping_bag</button>
+                <span id="cart-badge" class="absolute -top-1 -right-1 bg-secondary text-on-secondary text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<main class="pt-20">
+    <div class="px-margin-desktop max-w-container-max mx-auto py-12">
+        <div id="login-required" class="text-center py-20 hidden">
+            <span class="material-symbols-outlined text-6xl text-secondary mb-4">account_circle</span>
+            <h1 class="font-display-lg text-headline-md text-white mb-4">Please Login</h1>
+            <p class="font-body-lg text-on-surface-variant mb-8">You need to be logged in to view your profile</p>
+            <button class="bg-secondary text-on-secondary-fixed px-8 py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all" onclick="window.location.href='/login'">Login</button>
+        </div>
+
+        <div id="profile-content" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Profile Info Card -->
+            <div class="lg:col-span-1">
+                <div class="bg-surface-container-low p-8 rounded-lg text-center">
+                    <div class="w-24 h-24 bg-secondary/20 rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-secondary text-5xl">person</span>
+                    </div>
+                    <h2 id="profile-name" class="font-headline-md text-white mb-2">User Name</h2>
+                    <p id="profile-email" class="font-body-md text-on-surface-variant mb-6">user@email.com</p>
+                    <div class="space-y-3">
+                        <button class="w-full bg-secondary text-on-secondary-fixed py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all" onclick="editProfile()">Edit Profile</button>
+                        <button class="w-full border border-outline-variant text-white py-3 font-label-caps text-label-caps uppercase tracking-widest hover:bg-white/5 transition-all" onclick="logout()">Logout</button>
+                    </div>
+                </div>
+
+                <div class="bg-surface-container-low p-8 rounded-lg mt-6">
+                    <h3 class="font-headline-sm text-white mb-4">Quick Links</h3>
+                    <div class="space-y-3">
+                        <a href="/cart" class="flex items-center gap-3 text-on-surface-variant hover:text-secondary transition-colors">
+                            <span class="material-symbols-outlined">shopping_bag</span>
+                            <span>My Cart</span>
+                        </a>
+                        <a href="#" class="flex items-center gap-3 text-on-surface-variant hover:text-secondary transition-colors">
+                            <span class="material-symbols-outlined">order_history</span>
+                            <span>Order History</span>
+                        </a>
+                        <a href="#" class="flex items-center gap-3 text-on-surface-variant hover:text-secondary transition-colors">
+                            <span class="material-symbols-outlined">favorite</span>
+                            <span>Wishlist</span>
+                        </a>
+                        <a href="#" class="flex items-center gap-3 text-on-surface-variant hover:text-secondary transition-colors">
+                            <span class="material-symbols-outlined">settings</span>
+                            <span>Settings</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Details -->
+            <div class="lg:col-span-2 space-y-6">
+                <div class="bg-surface-container-low p-8 rounded-lg">
+                    <h3 class="font-headline-md text-white mb-6">Personal Information</h3>
+                    <form id="profile-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-2">Full Name</label>
+                                <input type="text" id="name" class="w-full bg-surface-container border border-outline-variant rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary transition-all">
+                            </div>
+                            <div>
+                                <label class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-2">Username</label>
+                                <input type="text" id="username" class="w-full bg-surface-container border border-outline-variant rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-2">Email</label>
+                            <input type="email" id="email" class="w-full bg-surface-container border border-outline-variant rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary transition-all">
+                        </div>
+                        <div>
+                            <label class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-2">Phone</label>
+                            <input type="tel" id="phone" class="w-full bg-surface-container border border-outline-variant rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary transition-all" placeholder="+91 98765 43210">
+                        </div>
+                        <button type="submit" class="bg-secondary text-on-secondary-fixed px-8 py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all">Save Changes</button>
+                    </form>
+                </div>
+
+                <div class="bg-surface-container-low p-8 rounded-lg">
+                    <h3 class="font-headline-md text-white mb-6">Shipping Address</h3>
+                    <form id="address-form" class="space-y-6">
+                        <div>
+                            <label class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-2">Address</label>
+                            <textarea id="address" rows="3" class="w-full bg-surface-container border border-outline-variant rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary transition-all" placeholder="Enter your full address"></textarea>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div>
+                                <label class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-2">City</label>
+                                <input type="text" id="city" class="w-full bg-surface-container border border-outline-variant rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary transition-all">
+                            </div>
+                            <div>
+                                <label class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-2">State</label>
+                                <input type="text" id="state" class="w-full bg-surface-container border border-outline-variant rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary transition-all">
+                            </div>
+                            <div>
+                                <label class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-2">PIN Code</label>
+                                <input type="text" id="pincode" class="w-full bg-surface-container border border-outline-variant rounded-lg px-4 py-3 text-white focus:outline-none focus:border-secondary transition-all">
+                            </div>
+                        </div>
+                        <button type="submit" class="bg-secondary text-on-secondary-fixed px-8 py-3 font-label-caps text-label-caps uppercase tracking-widest hover:brightness-110 transition-all">Save Address</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script>
+// Check if user is logged in
+function checkAuth() {
+    const user = JSON.parse(localStorage.getItem('user'));
+    const loginRequired = document.getElementById('login-required');
+    const profileContent = document.getElementById('profile-content');
+
+    if (!user) {
+        loginRequired.classList.remove('hidden');
+        profileContent.classList.add('hidden');
+        return false;
+    }
+
+    loginRequired.classList.add('hidden');
+    profileContent.classList.remove('hidden');
+    
+    // Populate profile data
+    document.getElementById('profile-name').textContent = user.name || user.username || 'User';
+    document.getElementById('profile-email').textContent = user.email || '';
+    document.getElementById('name').value = user.name || user.username || '';
+    document.getElementById('username').value = user.username || '';
+    document.getElementById('email').value = user.email || '';
+    
+    // Load saved address
+    const address = JSON.parse(localStorage.getItem('address')) || {};
+    document.getElementById('address').value = address.address || '';
+    document.getElementById('city').value = address.city || '';
+    document.getElementById('state').value = address.state || '';
+    document.getElementById('pincode').value = address.pincode || '';
+    document.getElementById('phone').value = address.phone || '';
+
+    return true;
+}
+
+function editProfile() {
+    document.getElementById('name').focus();
+}
+
+function logout() {
+    localStorage.removeItem('user');
+    localStorage.removeItem('token');
+    alert('You have been logged out');
+    window.location.href = '/';
+}
+
+// Profile form submission
+document.getElementById('profile-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    const user = JSON.parse(localStorage.getItem('user'));
+    const updatedUser = {
+        ...user,
+        name: document.getElementById('name').value,
+        username: document.getElementById('username').value,
+        email: document.getElementById('email').value
+    };
+
+    try {
+        const response = await fetch('/api/user/profile', {
+            method: 'PUT',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${localStorage.getItem('token')}`
+            },
+            body: JSON.stringify(updatedUser)
+        });
+
+        if (response.ok) {
+            localStorage.setItem('user', JSON.stringify(updatedUser));
+            alert('Profile updated successfully!');
+            document.getElementById('profile-name').textContent = updatedUser.name;
+            document.getElementById('profile-email').textContent = updatedUser.email;
+        } else {
+            alert('Failed to update profile');
+        }
+    } catch (error) {
+        console.error('Profile update error:', error);
+        // Fallback to local storage update
+        localStorage.setItem('user', JSON.stringify(updatedUser));
+        alert('Profile updated locally!');
+        document.getElementById('profile-name').textContent = updatedUser.name;
+        document.getElementById('profile-email').textContent = updatedUser.email;
+    }
+});
+
+// Address form submission
+document.getElementById('address-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    
+    const address = {
+        address: document.getElementById('address').value,
+        city: document.getElementById('city').value,
+        state: document.getElementById('state').value,
+        pincode: document.getElementById('pincode').value,
+        phone: document.getElementById('phone').value
+    };
+
+    localStorage.setItem('address', JSON.stringify(address));
+    alert('Address saved successfully!');
+});
+
+// Update cart badge
+function updateCartBadge() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+    const cartBadge = document.getElementById('cart-badge');
+    if (cartBadge) {
+        cartBadge.textContent = totalItems;
+    }
+}
+
+// Initialize
+document.addEventListener('DOMContentLoaded', () => {
+    checkAuth();
+    updateCartBadge();
+});
+</script>
+</body>
+</html>
